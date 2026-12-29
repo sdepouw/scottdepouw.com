@@ -8,7 +8,7 @@ Been a while! Figured I'd yap some more on this blog of mine, diving into a few 
 
 ## Revving up on Reading
 
-> Having fun isn't hard when you've got a library card! - [Arthur](https://youtube.com/watch?v=lyxEDSnegTU)
+> Having fun isn't hard when you've got a library card! - [Arthur](https://youtube.com/watch?v=lyxEDSnegTU){:target="_blank"}
 {: .prompt-info }
 
 I enjoy reading, and over the past several months I've made an effort to make it a habit, and here at the end of 2026 I can say that I've succeeded in that venture! I'm just starting what will be my tenth book of the year, a collection of essays and an overview of the French Revolution. The past nine, however, were various forms of fiction. Outside the occasional social media post I've not really discussed what I read at all, and I wanted to do so for multiple reasons. The biggest motivator here was to commit what I read to memory better, as sometimes after reading a book even major plot points or characters quickly fade from memory. I figured, since I have this blog that I seldom update, I may as well dump whatever thoughts I have about the books I've been reading here!
