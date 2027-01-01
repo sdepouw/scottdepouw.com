@@ -36,6 +36,6 @@ If you've never developed any kind of routine, one hope for posts about my own f
 > No matter how long or short you lift or run, you're out-pacing everyone choosing to idle. Habit-building matters! Even a very short stint of exercise a few times a week is better than a grueling trial that's given up a couple weeks in.
 {: .prompt-tip }
 
-## A Resolution for 2207
+## A Resolution for 2027
 
 I won't commit to anything concrete, but one of my goals for 2027 is to make more regular contributions to this web site. Instead of making a comment on a subreddit, write a post. Instead of just sharing something in a Discord channel, write a post! Giving myself the space to not only type, but also edit, refine, and then present, will help me out in the long run in many ways, and give a permanent reference to anyone else curious about whatever habits and hobbies I wind up writing about!
